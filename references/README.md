@@ -1,6 +1,6 @@
 # Referencias
 
-Este directorio se reserva para material de referencia estable utilizado por `ato-skill-governance`.
+Este directorio contiene doctrina compartida por las skills del plugin GovMan AI.
 
 Las referencias deben ser:
 
@@ -12,4 +12,4 @@ Las referencias deben ser:
 
 No agregues grandes corpus de referencia, volcados generados, memoria oculta, contenido orientado a RAG ni infraestructura de recuperación salvo que exista una necesidad operativa explícita y documentada.
 
-Las cinco referencias operativas están enlazadas desde `SKILL.md` y se consultan según la tarea. Añade otras referencias solo si tienen una necesidad concreta.
+Las guías específicas de cada fase viven junto a la skill que las utiliza. Añade material compartido aquí solo si varias skills lo necesitan.

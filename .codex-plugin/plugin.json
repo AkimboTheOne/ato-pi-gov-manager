@@ -1,0 +1,18 @@
+{
+  "name": "gov-man",
+  "version": "0.3.0",
+  "description": "Gobierno humano y práctico de artefactos de inteligencia artificial.",
+  "author": {
+    "name": "ATO"
+  },
+  "interface": {
+    "displayName": "GovMan AI",
+    "shortDescription": "Gobierno de artefactos IA",
+    "longDescription": "GovMan AI gobierna artefactos de inteligencia artificial con procesos explícitos y control humano. Su primer dominio es el diseño, revisión y evolución de skills; el catálogo crecerá conforme se definan capacidades concretas.",
+    "developerName": "ATO",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "defaultPrompt": "Ayúdame a gobernar este artefacto de inteligencia artificial."
+  },
+  "skills": "./skills"
+}
