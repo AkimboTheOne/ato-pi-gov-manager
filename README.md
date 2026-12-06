@@ -42,3 +42,21 @@ skills/
 GovMan ofrece orientación y enrutamiento; no es un runtime ni aplica políticas automáticamente. Mantiene supervisión humana, alcance delegado y trazabilidad. Nuevos dominios solo se incorporarán cuando exista una necesidad concreta, un contrato claro y una separación útil respecto de las capacidades actuales.
 
 Para revisar la integridad estática del paquete, ejecuta `python3 scripts/validate_plugin.py`. Los escenarios conductuales sirven como guía de revisión humana y no simulan la activación real del host.
+
+### Validar las skills con Skill Creator
+
+El validador oficial `quick_validate.py` pertenece al entorno de Codex y requiere PyYAML. Para ejecutarlo con dependencias aisladas del Python del sistema:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-dev.txt
+```
+
+Localiza `quick_validate.py` en la instalación de Skill Creator del host y pásale su ruta:
+
+```bash
+export SKILL_CREATOR_VALIDATOR_PATH="${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py"
+.venv/bin/python "$SKILL_CREATOR_VALIDATOR_PATH" skills/ato-gov-skill-governance
+```
+
+Usa `.venv/bin/python` para el validador; PyYAML es una dependencia de desarrollo y no forma parte del plugin instalado.
