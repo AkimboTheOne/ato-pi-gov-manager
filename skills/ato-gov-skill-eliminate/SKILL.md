@@ -7,4 +7,4 @@ description: Identifica pasos redundantes, dependencias y abstracciones que pued
 
 Después de validar el requisito, busca qué puede retirarse o integrarse sin perder la capacidad necesaria. Examina usos y referencias antes de proponer retirar artefactos; detente cuando quede el alcance mínimo que cumpla el requisito.
 
-Consulta [la guía de esta fase](reference.md) y [la doctrina compartida](../../references/doctrine.md). Ejecuta eliminaciones solo dentro del objetivo y permisos recibidos.
+Consulta [la guía de esta fase](reference.md) y [la doctrina compartida](../ato-gov-skill-governance/references/doctrine.md). Ejecuta eliminaciones solo dentro del objetivo y permisos recibidos.

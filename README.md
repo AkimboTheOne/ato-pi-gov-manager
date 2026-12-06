@@ -24,10 +24,10 @@ Los nombres usan `ato-gov-skill-<capacidad>` y coinciden exactamente con el dire
 
 ```text
 plugin.json
-references/doctrine.md
+skills/ato-gov-skill-governance/references/doctrine.md
 skills/
 ├── ato-gov-skill-info/SKILL.md
-├── ato-gov-skill-governance/SKILL.md
+├── ato-gov-skill-governance/{SKILL.md, charter.md, memory/, references/doctrine.md}
 ├── ato-gov-skill-question/SKILL.md + reference.md
 ├── ato-gov-skill-eliminate/SKILL.md + reference.md
 ├── ato-gov-skill-simplify/SKILL.md + reference.md
@@ -35,7 +35,7 @@ skills/
 └── ato-gov-skill-automate/SKILL.md + reference.md
 ```
 
-`FOUNDATION.md`, `AGENTS.md`, `memory/` y los documentos de charter son materiales de gobierno y mantenimiento del repositorio. `plugin.json` define el manifiesto portable. `.codex-plugin/plugin.json` declara las skills para el cliente Codex y mantiene su identidad y presentación sincronizadas. `agents/openai.yaml` bajo la coordinadora habilita su invocación implícita en Codex.
+`FOUNDATION.md` contiene doctrina compartida del plugin y `AGENTS.md` las reglas locales del repositorio. El charter, la política de memoria y la doctrina operativa del dominio de skills viven dentro de `skills/ato-gov-skill-governance/`. `FOUNDATION.md` conserva los fundamentos generales del plugin. `plugin.json` define el manifiesto portable. `.codex-plugin/plugin.json` declara las skills para Codex y mantiene su identidad y presentación sincronizadas. `agents/openai.yaml` bajo la coordinadora habilita su invocación implícita en Codex.
 
 ## Límites y evolución
 

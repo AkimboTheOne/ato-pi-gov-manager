@@ -1,4 +1,6 @@
-# Doctrina compartida
+# Doctrina operativa para gobernanza de skills
+
+Resumen aplicable a las skills del dominio inicial. `FOUNDATION.md` conserva los fundamentos generales de ingeniería del plugin.
 
 Aplica el orden **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar**. No optimices antes de simplificar ni automatices antes de que el proceso sea estable.
 
@@ -6,4 +8,4 @@ El agente ejerce control delegado dentro del objetivo, alcance y permisos recibi
 
 Prefiere comportamiento explícito, determinista, inspeccionable, reversible y auditable. Justifica partes móviles, dependencias, distribución, orquestación, autonomía y estado persistente por beneficio operativo demostrado. No añadas complejidad mayor que el problema.
 
-Esta doctrina no es un motor de runtime ni implementa cumplimiento automático. Consulta [memoria](../memory/README.md) cuando la tarea trate precedencia o promoción de memoria.
+Esta doctrina no es un motor de runtime ni implementa cumplimiento automático. Consulta la [política de memoria de la gobernanza de skills](../memory/README.md) cuando la tarea trate precedencia o promoción de memoria.

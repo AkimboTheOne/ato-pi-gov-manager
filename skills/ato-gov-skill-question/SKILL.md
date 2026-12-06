@@ -7,4 +7,4 @@ description: Evalúa necesidad, responsable, alcance, alternativas y riesgos ant
 
 Cuestiona el requisito, su responsable, problema real, alternativas, costo operativo e impacto arquitectónico. Aclara ambigüedades que cambien una decisión segura y comprueba si ya existe una capacidad equivalente.
 
-Consulta [la guía de esta fase](reference.md) para requisitos, identidad, validación y niveles de riesgo. Aplica [la doctrina compartida](../../references/doctrine.md). Recomienda, no conviertas la recomendación en aprobación.
+Consulta [la guía de esta fase](reference.md) para requisitos, identidad, validación y niveles de riesgo. Aplica [la doctrina compartida](../ato-gov-skill-governance/references/doctrine.md). Recomienda, no conviertas la recomendación en aprobación.

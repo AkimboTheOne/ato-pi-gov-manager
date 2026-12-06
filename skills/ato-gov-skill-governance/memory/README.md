@@ -84,7 +84,7 @@ No debe prevalecer sobre la memoria local de instalación del repositorio activo
 
 Cuando la plataforma disponga de estas capas de memoria, al aplicar esta skill en un repositorio se debe leer la memoria en este orden:
 
-1. **Memoria local de instalación del repositorio**, en `.gov-man-ai/`.
+1. **Memoria local de instalación del repositorio**, en `.ato-gov-man/`.
 2. **Memoria global del usuario**, en el entorno del agente que consume la skill (por ejemplo, Codex).
 3. **Memoria canónica de la skill**, en `memory/`.
 
@@ -119,7 +119,7 @@ Estos directorios son puntos de extensión reservados; no es obligatorio crearlo
 Un repositorio consumidor puede crear:
 
 ```text
-.gov-man-ai/
+.ato-gov-man/
 ├── decisions/
 ├── reviews/
 ├── exceptions/

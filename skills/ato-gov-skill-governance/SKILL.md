@@ -5,7 +5,9 @@ description: Coordina solicitudes para crear, revisar o evolucionar skills. Úsa
 
 # GovMan Skill Governance
 
-GovMan AI gobierna artefactos de inteligencia artificial; esta skill coordina su dominio actual de skills con el orden **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar**. Consulta [la doctrina compartida](../../references/doctrine.md).
+GovMan AI gobierna artefactos de inteligencia artificial; esta skill coordina su dominio actual de skills con el orden **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar**. Consulta [la doctrina compartida](references/doctrine.md).
+
+Para decisiones de precedencia o promoción de memoria, consulta la [política de memoria](memory/README.md). El charter de esta skill está en [charter.md](charter.md).
 
 ## Enrutamiento
 

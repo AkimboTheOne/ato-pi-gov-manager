@@ -2,7 +2,7 @@
 
 ## Propósito
 
-`gov-man-skill-governance` coordina el diseño, revisión, activación, límites de runtime y evolución de skills dentro del dominio inicial de GovMan AI, cuyo propósito es gobernar artefactos de inteligencia artificial.
+`ato-gov-skill-governance` coordina el diseño, revisión, activación, límites de runtime y evolución de skills dentro del dominio inicial de GovMan AI, cuyo propósito es gobernar artefactos de inteligencia artificial.
 
 Su propósito es mantener el trabajo con skills estable, controlable, repetible, auditable y comprensible bajo presión operativa.
 

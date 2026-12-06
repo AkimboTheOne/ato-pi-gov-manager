@@ -211,7 +211,7 @@ No introduzcas una arquitectura más compleja que el problema que debe resolver.
 
 ## Gobernanza de memoria
 
-Al trabajar con memoria de gobernanza, sigue `memory/README.md`.
+Al trabajar con memoria de gobernanza de skills, sigue `skills/ato-gov-skill-governance/memory/README.md`.
 
 No escribas contexto específico del repositorio, usuario u organización en la memoria canónica de la skill.
 
