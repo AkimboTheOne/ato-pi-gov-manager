@@ -1,2 +1,5 @@
+interface:
+  display_name: "GovMan: acelerar procesos"
+  short_description: "Optimiza flujos de skills estables con fricción medible."
 policy:
   allow_implicit_invocation: false

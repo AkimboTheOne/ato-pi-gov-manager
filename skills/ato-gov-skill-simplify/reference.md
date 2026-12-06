@@ -6,7 +6,7 @@ Comprueba que la solución sea proporcional al problema, mantenible bajo presió
 
 ## Distribución de instrucciones
 
-Para cualquier skill, mantén en `SKILL.md` propósito, flujo esencial, restricciones compartidas y enlaces con condiciones claras de lectura. Divide instrucciones extensas en unidades enfocadas y atómicas según su dominio o modo de uso; carga solo las pertinentes. Evita referencias vacías, contenido duplicado y capas de navegación innecesarias. No impongas a otras skills las cinco categorías de esta skill.
+Para cualquier skill, mantén en `SKILL.md` propósito, flujo esencial, restricciones compartidas y enlaces con condiciones claras de lectura. Revisa también plantillas, referencias y artefactos de interfaz (`agents/openai.yaml` en Codex): cada uno debe tener un propósito vigente, describir la capacidad real y estar conectado al flujo cuando corresponda. Simplifica o corrige esos artefactos como parte de la skill; no conviertas una revisión ligera en una auditoría extensa. Divide instrucciones extensas en unidades enfocadas según modo o dominio, y separa capacidades solo si cambian sus activadores, entradas o criterios de éxito. Carga únicamente los recursos necesarios para la solicitud actual y justifica el contexto adicional por su utilidad. Evita referencias vacías, contenido duplicado y capas de navegación innecesarias. No impongas a otras skills las cinco categorías de esta skill.
 
 ## Herramientas, contexto y memoria
 

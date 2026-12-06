@@ -233,6 +233,8 @@ Antes de introducir componentes nuevos, pregunta:
 - ¿Introduce riesgo operativo?
 - ¿Implica escalar prematuramente?
 
+Al evolucionar skills o artefactos de IA, puede consultarse el [catálogo de patrones agentic](https://github.com/nibzard/awesome-agentic-patterns) como fuente de candidatos. No es una norma: evalúa evidencia, estado del patrón, costo operativo y coherencia con esta doctrina antes de adoptarlo; conserva esta referencia para futuras revisiones.
+
 ---
 
 ## Antipatrones

@@ -1,2 +1,5 @@
+interface:
+  display_name: "GovMan: gobernanza de skills"
+  short_description: "Coordina solicitudes y enruta a la fase adecuada."
 policy:
   allow_implicit_invocation: true

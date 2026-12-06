@@ -1,2 +1,5 @@
+interface:
+  display_name: "GovMan: información del plugin"
+  short_description: "Resume las capacidades y límites actuales de GovMan."
 policy:
   allow_implicit_invocation: false
