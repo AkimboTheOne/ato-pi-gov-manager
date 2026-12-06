@@ -2,4 +2,4 @@ interface:
   display_name: "GovMan: simplificar skills"
   short_description: "Aclara instrucciones, estructura, plantillas y metadatos."
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

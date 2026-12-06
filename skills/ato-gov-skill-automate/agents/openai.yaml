@@ -2,4 +2,4 @@ interface:
   display_name: "GovMan: evaluar automatización"
   short_description: "Evalúa preparación, límites y supervisión humana."
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

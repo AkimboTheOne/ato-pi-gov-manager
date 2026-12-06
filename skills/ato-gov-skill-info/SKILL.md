@@ -1,12 +1,12 @@
 ---
 name: ato-gov-skill-info
-description: Resume las capacidades disponibles de GovMan AI cuando pregunten qué hace el plugin. No inicia ni coordina tareas de gobernanza.
+description: Informa las capacidades actuales y los límites de GovMan AI cuando pregunten qué hace el plugin o soliciten su inventario.
 ---
 
 # Información del plugin
 
-Responde únicamente consultas sobre las capacidades actuales de GovMan AI. Resume las skills disponibles y sus límites según sus descripciones; no ejecutes ni enrutes tareas de gobernanza.
+Responde consultas sobre las capacidades actuales de GovMan AI. Usa la raíz del plugin al que pertenece esta skill; no asumas que coincide con el repositorio abierto. Lee `plugin.json` y `VERSION` si están disponibles. Enumera los directorios `skills/ato-gov-skill-*/` y resume el nombre y la descripción del frontmatter de cada `SKILL.md`, incluida esta skill. Distingue información, coordinación y fases de gobernanza; explica que la coordinadora dirige tareas a una fase adecuada y que las skills de fase también pueden activarse directamente. No presentes capacidades futuras como disponibles.
 
-Al describir una capacidad, indica el nombre de la skill correspondiente y qué cubre. No presentes capacidades futuras como disponibles. Si la persona también plantea una tarea de gobernanza, responde primero la consulta de inventario y deja que una solicitud de trabajo posterior entre por la coordinadora o por invocación directa.
+Si no puedes leer la raíz del plugin, usa el catálogo de skills disponible en el host o el README e indica brevemente cuál fue la fuente; no presentes un inventario parcial como exhaustivo. Si la persona combina una consulta de inventario con una tarea, responde el inventario y continúa la tarea a través de `ato-gov-skill-governance`, conservando el contexto. La coordinadora no debe volver a enrutar a esta skill cuando la solicitud compuesta ya recibió respuesta de inventario.
 
-Esta skill es un destino terminal de información: nunca enruta de vuelta a la coordinadora ni a otra skill.
+Para una consulta solo informativa, esta skill es terminal y no enruta a otras skills.

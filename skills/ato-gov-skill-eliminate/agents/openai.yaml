@@ -2,4 +2,4 @@ interface:
   display_name: "GovMan: eliminar complejidad"
   short_description: "Detecta duplicación y elementos prescindibles en skills."
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

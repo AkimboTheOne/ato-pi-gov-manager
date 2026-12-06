@@ -18,7 +18,7 @@ Las skills pueden invocarse directamente; la coordinadora enruta según la etapa
 
 ### Convención de skills
 
-Los nombres usan `ato-gov-skill-<capacidad>` y coinciden exactamente con el directorio. La descripción de cada `SKILL.md` indica el objetivo y cuándo aplica; solo la coordinadora tiene activación implícita. Las skills de fase y `info` se invocan directamente o desde la coordinadora.
+Los nombres usan `ato-gov-skill-<capacidad>` y coinciden exactamente con el directorio. La descripción de cada `SKILL.md` indica el objetivo y cuándo aplica. Todas las skills permiten selección implícita y también invocación directa; la coordinadora es la entrada general para tareas y enruta a una sola fase. `info` informa el catálogo y es terminal para consultas solo informativas.
 
 ## Estructura
 
@@ -35,7 +35,7 @@ skills/
 └── ato-gov-skill-automate/SKILL.md + reference.md
 ```
 
-`FOUNDATION.md` contiene los fundamentos generales del plugin y `AGENTS.md` las reglas locales del repositorio. El charter, la política de memoria y la doctrina operativa del dominio de skills viven dentro de `skills/ato-gov-skill-governance/`. `plugin.json` define el manifiesto portable. `.codex-plugin/plugin.json` declara las skills para Codex y mantiene su identidad y presentación sincronizadas. `agents/openai.yaml` bajo la coordinadora habilita su invocación implícita en Codex.
+`FOUNDATION.md` contiene los fundamentos generales del plugin y `AGENTS.md` las reglas locales del repositorio. El charter, la política de memoria y la doctrina operativa del dominio de skills viven dentro de `skills/ato-gov-skill-governance/`. `plugin.json` define el manifiesto portable. `.codex-plugin/plugin.json` declara las skills para Codex y mantiene su identidad y presentación sincronizadas. Cada `agents/openai.yaml` define la interfaz y habilita selección implícita en Codex.
 
 ## Límites y evolución
 
