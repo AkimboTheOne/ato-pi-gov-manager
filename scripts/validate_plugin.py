@@ -7,7 +7,22 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-SEMVER = re.compile(r"^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$")
+SEMVER = re.compile(
+    r"^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)"
+    r"(?:-((?:0|[1-9]\d*|\d*[A-Za-z-][0-9A-Za-z-]*)"
+    r"(?:\.(?:0|[1-9]\d*|\d*[A-Za-z-][0-9A-Za-z-]*))*))?"
+    r"(?:\+([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?$")
+
+
+def yaml_section(content, section):
+    match = re.search(rf"(?m)^{re.escape(section)}:\s*(?:#.*)?$", content)
+    if not match:
+        return ""
+    remainder = content[match.end():]
+    next_section = re.search(r"(?m)^\S", remainder)
+    return remainder[:next_section.start()] if next_section else remainder
+
+
 def main():
     errors = []
     manifests = []
@@ -59,9 +74,13 @@ def main():
             errors.append(f"{directory.name}: missing VERSION")
         try:
             ui = ui_file.read_text()
-            for key in ("display_name", "short_description", "allow_implicit_invocation"):
-                if not re.search(rf"(?m)^\s*{key}:\s*\S+", ui):
-                    errors.append(f"{directory.name}/agents/openai.yaml: missing {key}")
+            interface = yaml_section(ui, "interface")
+            policy = yaml_section(ui, "policy")
+            for key in ("display_name", "short_description"):
+                if not re.search(rf"(?m)^  {key}:\s*\S+", interface):
+                    errors.append(f"{directory.name}/agents/openai.yaml: missing interface.{key}")
+            if not re.search(r"(?m)^  allow_implicit_invocation:\s*(true|false)\s*(?:#.*)?$", policy):
+                errors.append(f"{directory.name}/agents/openai.yaml: missing boolean policy.allow_implicit_invocation")
         except OSError:
             errors.append(f"{directory.name}: missing agents/openai.yaml")
 
