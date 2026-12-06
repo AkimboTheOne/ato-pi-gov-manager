@@ -235,6 +235,8 @@ Antes de introducir componentes nuevos, pregunta:
 
 Al evolucionar skills o artefactos de IA, puede consultarse el [catálogo de patrones agentic](https://github.com/nibzard/awesome-agentic-patterns) como fuente de candidatos. No es una norma: evalúa evidencia, estado del patrón, costo operativo y coherencia con esta doctrina antes de adoptarlo; conserva esta referencia para futuras revisiones.
 
+Para validar la integridad estática del plugin, ejecuta `python3 scripts/validate_plugin.py`. El chequeo es local, no instala dependencias y no valida la selección implícita de skills ni el comportamiento del modelo en Codex. Los escenarios conductuales de `evals/behavioral-review.md` son una guía de revisión humana, no una suite automatizada ni una puerta de CI.
+
 ---
 
 ## Antipatrones

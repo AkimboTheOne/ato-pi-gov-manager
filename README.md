@@ -35,8 +35,10 @@ skills/
 └── ato-gov-skill-automate/SKILL.md + reference.md
 ```
 
-`FOUNDATION.md` contiene doctrina compartida del plugin y `AGENTS.md` las reglas locales del repositorio. El charter, la política de memoria y la doctrina operativa del dominio de skills viven dentro de `skills/ato-gov-skill-governance/`. `FOUNDATION.md` conserva los fundamentos generales del plugin. `plugin.json` define el manifiesto portable. `.codex-plugin/plugin.json` declara las skills para Codex y mantiene su identidad y presentación sincronizadas. `agents/openai.yaml` bajo la coordinadora habilita su invocación implícita en Codex.
+`FOUNDATION.md` contiene los fundamentos generales del plugin y `AGENTS.md` las reglas locales del repositorio. El charter, la política de memoria y la doctrina operativa del dominio de skills viven dentro de `skills/ato-gov-skill-governance/`. `plugin.json` define el manifiesto portable. `.codex-plugin/plugin.json` declara las skills para Codex y mantiene su identidad y presentación sincronizadas. `agents/openai.yaml` bajo la coordinadora habilita su invocación implícita en Codex.
 
 ## Límites y evolución
 
 GovMan ofrece orientación y enrutamiento; no es un runtime ni aplica políticas automáticamente. Mantiene supervisión humana, alcance delegado y trazabilidad. Nuevos dominios solo se incorporarán cuando exista una necesidad concreta, un contrato claro y una separación útil respecto de las capacidades actuales.
+
+Para revisar la integridad estática del paquete, ejecuta `python3 scripts/validate_plugin.py`. Los escenarios conductuales sirven como guía de revisión humana y no simulan la activación real del host.

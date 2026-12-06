@@ -8,4 +8,6 @@ El agente ejerce control delegado dentro del objetivo, alcance y permisos recibi
 
 Prefiere comportamiento explícito, determinista, inspeccionable, reversible y auditable. Justifica partes móviles, dependencias, distribución, orquestación, autonomía y estado persistente por beneficio operativo demostrado. No añadas complejidad mayor que el problema.
 
+Reutiliza primero las skills y herramientas nativas disponibles en la superficie activa. GovMan gobierna necesidad, alcance, límites y criterios de aceptación; las capacidades creadoras especializadas implementan el artefacto. No dupliques sus inicializadores, herramientas ni interfaces, y no presupongas que una capacidad está disponible en todos los hosts. Los nombres y comandos específicos son ejemplos dependientes de la superficie, no contratos de GovMan.
+
 Esta doctrina no es un motor de runtime ni implementa cumplimiento automático. Consulta la [política de memoria de la gobernanza de skills](../memory/README.md) cuando la tarea trate precedencia o promoción de memoria.

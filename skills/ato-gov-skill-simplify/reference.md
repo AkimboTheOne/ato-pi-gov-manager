@@ -10,6 +10,8 @@ Para cualquier skill, mantén en `SKILL.md` propósito, flujo esencial, restricc
 
 ## Herramientas, contexto y memoria
 
-Usa herramientas directas y la cadena mínima con un final definido; no elijas herramientas por suposición. Carga solo contexto pertinente y trazable; evita volcados, redundancia y expansión que aumente ambigüedad o superficie de alucinación.
+Usa primero las herramientas y skills nativas disponibles en la superficie activa, con la cadena mínima y un final definido. No presupongas disponibilidad ni construyas una capa de compatibilidad que replique interfaces existentes. Por ejemplo, un flujo de GitHub puede usar `gh` para operaciones locales/remotas vía CLI y `$github` para las operaciones que la aplicación conectada ofrezca; ambos dependen del host y sus conexiones. Carga solo contexto pertinente y trazable; evita volcados, redundancia y expansión que aumente ambigüedad o superficie de alucinación.
+
+Cuando una skill creadora especializada esté disponible, úsala para implementar el artefacto después de que GovMan haya establecido necesidad, alcance y aceptación. No dupliques sus plantillas o procedimientos de creación dentro de las skills de gobernanza.
 
 Prefiere memoria local, legible y de solo lectura por defecto. No escribas memoria sin intención explícita, propósito, procedencia y alcance claros. Evita mutaciones ocultas y crecimiento ilimitado. Para precedencia, separación entre memoria local, global y canónica, y promoción con aprobación humana, consulta la [política de memoria](../ato-gov-skill-governance/memory/README.md). No conviertas una preferencia local o información confidencial en doctrina compartida.
