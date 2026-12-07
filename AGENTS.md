@@ -211,7 +211,7 @@ No introduzcas una arquitectura más compleja que el problema que debe resolver.
 
 ## Gobernanza de memoria
 
-Al trabajar con memoria de gobernanza, sigue `memory/README.md`.
+Al trabajar con memoria de gobernanza de skills, sigue `skills/ato-gov-skill-governance/memory/README.md`.
 
 No escribas contexto específico del repositorio, usuario u organización en la memoria canónica de la skill.
 
@@ -232,6 +232,10 @@ Antes de introducir componentes nuevos, pregunta:
 - ¿Las personas pueden auditarlo fácilmente?
 - ¿Introduce riesgo operativo?
 - ¿Implica escalar prematuramente?
+
+Al evolucionar skills o artefactos de IA, puede consultarse el [catálogo de patrones agentic](https://github.com/nibzard/awesome-agentic-patterns) como fuente de candidatos. No es una norma: evalúa evidencia, estado del patrón, costo operativo y coherencia con esta doctrina antes de adoptarlo; conserva esta referencia para futuras revisiones.
+
+Para validar la integridad estática del plugin, ejecuta `python3 scripts/validate_plugin.py`. El chequeo es local, no instala dependencias y no valida la selección implícita de skills ni el comportamiento del modelo en Codex. Los escenarios conductuales de `evals/behavioral-review.md` son una guía de revisión humana, no una suite automatizada ni una puerta de CI.
 
 ---
 

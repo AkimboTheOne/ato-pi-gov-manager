@@ -99,19 +99,11 @@ Todo lo que no se incluya explícitamente debería quedar fuera del alcance por 
 
 # Restricciones de ingeniería
 
-## Orden obligatorio de ingeniería
+## Flujo de la skill
 
-La skill siempre debe operar en este orden:
+Describe las etapas y el orden que requiere la capacidad concreta de la skill. Incluye solo los pasos necesarios y explica las condiciones para continuar, detenerse o solicitar aclaración.
 
-1. Preguntar (Question)
-2. Eliminar (Eliminate)
-3. Simplificar (Simplify)
-4. Acelerar (Accelerate)
-5. Automatizar (Automate)
-
-No optimices antes de simplificar.
-
-No automatices antes de alcanzar estabilidad operativa.
+El orden Preguntar → Eliminar → Simplificar → Acelerar → Automatizar orienta las decisiones de gobernanza de GovMan; no es un flujo obligatorio para todas las skills.
 
 ---
 

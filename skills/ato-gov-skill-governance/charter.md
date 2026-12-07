@@ -1,8 +1,8 @@
-# Charter de la skill: ATO Skill Governance
+# Charter de la skill: GovMan Skill Governance
 
 ## Propósito
 
-`ato-skill-governance` gobierna el diseño, la revisión, la activación, los límites de runtime y la evolución de las skills de IA.
+`ato-gov-skill-governance` coordina el diseño, revisión, activación, límites de runtime y evolución de skills dentro del dominio inicial de GovMan AI, cuyo propósito es gobernar artefactos de inteligencia artificial.
 
 Su propósito es mantener el trabajo con skills estable, controlable, repetible, auditable y comprensible bajo presión operativa.
 

@@ -84,11 +84,17 @@ No debe prevalecer sobre la memoria local de instalación del repositorio activo
 
 Cuando la plataforma disponga de estas capas de memoria, al aplicar esta skill en un repositorio se debe leer la memoria en este orden:
 
-1. **Memoria local de instalación del repositorio**, en `.ato-skill-governance/`.
+1. **Memoria local de instalación del repositorio**, en `.ato-gov-man/`.
 2. **Memoria global del usuario**, en el entorno del agente que consume la skill (por ejemplo, Codex).
 3. **Memoria canónica de la skill**, en `memory/`.
 
 La memoria local de instalación del repositorio tiene prioridad para las decisiones sobre el repositorio activo.
+
+### Transición desde la ruta anterior
+
+Antes de consultar la memoria local, comprueba tanto `.ato-gov-man/` como la ruta anterior `.ato-skill-governance/`. Si solo existe una, úsala como memoria local. Si existen ambas, consulta las dos: conserva las decisiones compatibles y, si hay instrucciones o decisiones incompatibles, no supongas que una ruta prevalece por su nombre o fecha; señala el conflicto y solicita una decisión humana antes de actuar sobre él.
+
+Para nuevas instalaciones usa `.ato-gov-man/`. No muevas, combines, sobrescribas ni elimines la memoria anterior automáticamente. Si se solicita migrarla, revisa ambas rutas, preserva su contenido y resuelve los conflictos con la persona antes de aplicar cambios.
 
 La memoria global del usuario puede orientar valores predeterminados, pero no debe anular decisiones explícitas locales.
 
@@ -119,7 +125,7 @@ Estos directorios son puntos de extensión reservados; no es obligatorio crearlo
 Un repositorio consumidor puede crear:
 
 ```text
-.ato-skill-governance/
+.ato-gov-man/
 ├── decisions/
 ├── reviews/
 ├── exceptions/

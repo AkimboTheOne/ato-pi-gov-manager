@@ -1,0 +1,5 @@
+interface:
+  display_name: "GovMan: validar necesidad y alcance"
+  short_description: "Cuestiona requisitos, alternativas y riesgos de una skill."
+policy:
+  allow_implicit_invocation: true
