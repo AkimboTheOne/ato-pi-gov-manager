@@ -90,6 +90,12 @@ Cuando la plataforma disponga de estas capas de memoria, al aplicar esta skill e
 
 La memoria local de instalación del repositorio tiene prioridad para las decisiones sobre el repositorio activo.
 
+### Transición desde la ruta anterior
+
+Antes de consultar la memoria local, comprueba tanto `.ato-gov-man/` como la ruta anterior `.ato-skill-governance/`. Si solo existe una, úsala como memoria local. Si existen ambas, consulta las dos: conserva las decisiones compatibles y, si hay instrucciones o decisiones incompatibles, no supongas que una ruta prevalece por su nombre o fecha; señala el conflicto y solicita una decisión humana antes de actuar sobre él.
+
+Para nuevas instalaciones usa `.ato-gov-man/`. No muevas, combines, sobrescribas ni elimines la memoria anterior automáticamente. Si se solicita migrarla, revisa ambas rutas, preserva su contenido y resuelve los conflictos con la persona antes de aplicar cambios.
+
 La memoria global del usuario puede orientar valores predeterminados, pero no debe anular decisiones explícitas locales.
 
 La memoria canónica de la skill gobierna la doctrina reutilizable. No debe almacenar preferencias específicas del repositorio o usuario, decisiones confidenciales de la organización ni excepciones locales.
