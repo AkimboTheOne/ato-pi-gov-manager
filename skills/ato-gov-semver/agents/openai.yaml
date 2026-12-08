@@ -1,0 +1,5 @@
+interface:
+  display_name: "GovMan: gestionar SemVer"
+  short_description: "Valida versiones de artefactos de gobierno."
+policy:
+  allow_implicit_invocation: true

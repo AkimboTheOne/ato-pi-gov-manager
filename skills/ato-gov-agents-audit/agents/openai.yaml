@@ -1,0 +1,5 @@
+interface:
+  display_name: "GovMan: auditar AGENTS.md"
+  short_description: "Audita AGENTS.md sin modificar archivos."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "GovMan: gobernanza de AGENTS.md"
+  short_description: "Coordina gobierno de AGENTS.md por proyecto."
+policy:
+  allow_implicit_invocation: true

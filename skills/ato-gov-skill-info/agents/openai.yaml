@@ -1,5 +1,5 @@
 interface:
   display_name: "GovMan: información y capacidades"
-  short_description: "Describe el catálogo y los límites actuales de GovMan."
+  short_description: "Responde inventarios y deriva solicitudes mixtas."
 policy:
   allow_implicit_invocation: true

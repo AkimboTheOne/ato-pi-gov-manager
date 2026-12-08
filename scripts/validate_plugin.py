@@ -43,10 +43,23 @@ def main():
         if codex_manifest.get("skills") not in ("./skills", "./skills/"):
             errors.append(".codex-plugin/plugin.json must point to ./skills")
 
+    try:
+        root_version = (ROOT / "VERSION").read_text().strip()
+        if not SEMVER.fullmatch(root_version):
+            errors.append("VERSION: invalid SemVer")
+        if len(manifests) == 2 and root_version != manifests[0][1].get("version"):
+            errors.append("VERSION and plugin manifest versions differ")
+    except OSError:
+        errors.append("missing root VERSION")
+
     skills_root = ROOT / "skills"
-    skill_dirs = sorted(path for path in skills_root.iterdir() if path.is_dir() and path.name.startswith("ato-gov-skill-"))
+    prefixes = ("ato-gov-skill-", "ato-gov-agents-")
+    skill_dirs = sorted(
+        path for path in skills_root.iterdir()
+        if path.is_dir() and (path.name.startswith(prefixes) or path.name == "ato-gov-semver")
+    )
     if not skill_dirs:
-        errors.append("no ato-gov-skill-* directories found")
+        errors.append("no governed skill directories found")
     for directory in skill_dirs:
         skill_file = directory / "SKILL.md"
         version_file = directory / "VERSION"
@@ -103,7 +116,7 @@ def main():
         for error in errors:
             print(f"FAIL: {error}")
         return 1
-    print(f"OK: plugin manifests, {len(skill_dirs)} skills, and local Markdown links")
+    print(f"OK: plugin manifests, {len(skill_dirs)} governed skills, and local Markdown links")
     return 0
 
 

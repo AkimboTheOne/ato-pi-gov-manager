@@ -1,6 +1,6 @@
 # GovMan AI
 
-**GovMan AI — Gobierno de Artefactos de Inteligencia Artificial** es un plugin local para gobernar artefactos de IA. Su identidad abarca el ciclo de vida de esos artefactos; su primer dominio implementado son las skills, con procesos y límites humanos para diseñarlas, revisarlas y evolucionarlas. El catálogo crecerá en futuras iteraciones a medida que se definan capacidades concretas.
+**GovMan AI — Gobierno de Artefactos de Inteligencia Artificial** es un plugin local para gobernar artefactos de IA. Sus dominios implementados son las skills, los archivos `AGENTS.md` y el versionado SemVer de sus artefactos, con procesos y límites humanos para diseñarlos, mantenerlos y revisarlos.
 
 ## Capacidades actuales
 
@@ -14,12 +14,20 @@
 | `ato-gov-skill-simplify` | Simplifica estructura e instrucciones de skills. |
 | `ato-gov-skill-accelerate` | Optimiza procesos estables con fricción medible. |
 | `ato-gov-skill-automate` | Evalúa preparación, límites y supervisión de automatización. |
+| `ato-gov-agents-governance` | Coordina solicitudes sobre archivos `AGENTS.md` y enruta a una sola fase. |
+| `ato-gov-agents-audit` | Audita de solo lectura el conjunto `AGENTS.md` del proyecto. |
+| `ato-gov-agents-question` | Valida necesidad, responsable, clientes, alcance y riesgos. |
+| `ato-gov-agents-eliminate` | Identifica duplicación o reglas innecesarias entre niveles. |
+| `ato-gov-agents-simplify` | Diseña y simplifica guías y plantillas raíz o anidadas. |
+| `ato-gov-agents-accelerate` | Reduce fricción medible en un proceso de mantenimiento estable. |
+| `ato-gov-agents-automate` | Evalúa automatización con límites y supervisión humana. |
+| `ato-gov-semver` | Infiere y valida versiones SemVer del plugin y sus artefactos de gobierno. |
 
-Las skills pueden invocarse directamente; la coordinadora enruta según la etapa pertinente. El proceso aplica **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar** sin forzar las cinco fases en cambios menores.
+Las skills pueden invocarse directamente; cada coordinadora enruta según el dominio y la etapa pertinente. El proceso aplica **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar** sin forzar las cinco fases en cambios menores. La auditoría integral es explícita y de solo lectura.
 
 ### Convención de skills
 
-Los nombres usan `ato-gov-skill-<capacidad>` y coinciden exactamente con el directorio. La descripción de cada `SKILL.md` indica el objetivo y cuándo aplica. Las skills pueden invocarse directamente; su selección implícita se rige por `agents/openai.yaml`. La coordinadora es la entrada general para tareas y enruta a una sola fase. `info` es terminal para consultas de inventario; `audit` requiere invocación explícita para no competir con la coordinadora ni las fases.
+Las skills de dominio usan los prefijos `ato-gov-skill-<capacidad>` y `ato-gov-agents-<capacidad>`; `ato-gov-semver` es transversal a ambos. Los nombres coinciden exactamente con el directorio. La descripción de cada `SKILL.md` indica el objetivo y cuándo aplica. Las skills pueden invocarse directamente; su selección implícita se rige por `agents/openai.yaml`. Cada coordinadora atiende un dominio y enruta a una sola fase. `info` es terminal para consultas de inventario; ambas skills `audit` requieren invocación explícita para no competir con la coordinación ni las fases.
 
 ## Estructura
 
@@ -34,10 +42,13 @@ skills/
 ├── ato-gov-skill-eliminate/SKILL.md + reference.md
 ├── ato-gov-skill-simplify/SKILL.md + reference.md
 ├── ato-gov-skill-accelerate/SKILL.md + reference.md
-└── ato-gov-skill-automate/SKILL.md + reference.md
+├── ato-gov-skill-automate/SKILL.md + reference.md
+├── ato-gov-agents-*/{SKILL.md, VERSION, agents/openai.yaml}
+├── ato-gov-semver/{SKILL.md, VERSION, agents/openai.yaml, references/govman-policy.md}
+└── templates/{skill-charter.template.md, agents-md/}
 ```
 
-`FOUNDATION.md` contiene los fundamentos generales del plugin y `AGENTS.md` las reglas locales del repositorio. El charter, la política de memoria y la doctrina operativa del dominio de skills viven dentro de `skills/ato-gov-skill-governance/`. `plugin.json` define el manifiesto portable. `.codex-plugin/plugin.json` declara las skills para Codex y mantiene su identidad y presentación sincronizadas. Cada `agents/openai.yaml` define la interfaz y habilita selección implícita en Codex.
+`FOUNDATION.md` contiene los fundamentos generales del plugin y `AGENTS.md` las reglas locales del repositorio. La doctrina operativa de cada dominio vive junto a su coordinadora. Las plantillas raíz y anidada se encuentran en `skills/templates/agents-md/`; la referencia multicliente está en `references/clients/agents-md.md`. `plugin.json` define el manifiesto portable. `.codex-plugin/plugin.json` declara las skills para Codex y mantiene su identidad y presentación sincronizadas. Cada `agents/openai.yaml` define la interfaz y política de invocación en Codex.
 
 ## Límites y evolución
 

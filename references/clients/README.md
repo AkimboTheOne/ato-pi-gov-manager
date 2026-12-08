@@ -13,3 +13,7 @@ Las notas de licencia identifican lo que las fuentes oficiales declaran sobre la
 | GitHub Copilot | [github-copilot.md](github-copilot.md) |
 | VS Code | [vscode.md](vscode.md) |
 | Kiro | [kiro.md](kiro.md) |
+
+## Archivos AGENTS.md
+
+La [matriz de compatibilidad de `AGENTS.md`](agents-md.md) resume el descubrimiento y la configuración documentados para Codex, GitHub Copilot y Gemini CLI. Describe un formato Markdown abierto, no una extensión de Agent Skills.
