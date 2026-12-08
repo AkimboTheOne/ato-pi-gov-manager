@@ -1,10 +1,12 @@
 # Plantilla de charter de skill
 
+Este charter es un artefacto complementario de diseño y mantenimiento; Agent Skills no lo exige ni define su formato. No sustituye `SKILL.md`, que contiene los metadatos requeridos y las instrucciones que el agente necesita para realizar la tarea. Inclúyelo junto a una skill solo si aporta valor como documentación auxiliar. Úsalo cuando aclare decisiones relevantes de alcance, responsabilidades o riesgo; omite las secciones que no apliquen. No añadas runtime, herramientas, memoria o controles solo para completar la plantilla.
+
 ## Propósito
 
-Este documento define la identidad operativa, los límites arquitectónicos, las restricciones de comportamiento y las expectativas de gobernanza de una skill.
+Este documento ayuda a definir una capacidad reutilizable y sus límites. Agent Skills empaqueta conocimiento especializado e instrucciones para tareas o flujos reconocibles; las carpetas de recursos son opcionales y se cargan cuando el agente las necesita.
 
-Una skill debe ser:
+La capacidad debería ser:
 
 - comprensible;
 - acotada;
@@ -40,7 +42,7 @@ Mantén en inglés los nombres de archivos y directorios, los campos e identific
 
 ## Propósito principal
 
-Describe la única capacidad operativa que esta skill debe proporcionar.
+Describe la capacidad operativa reutilizable que esta skill aporta y el problema concreto que resuelve. Mantén el propósito coherente con `description` y las condiciones de uso de `SKILL.md`.
 
 El propósito debe ser:
 
@@ -50,7 +52,7 @@ El propósito debe ser:
 
 Evita objetivos vagos.
 
-Una skill debería resolver un problema concreto.
+Una skill debería ayudar a completar una tarea o flujo reconocible con mayor consistencia o conocimiento especializado.
 
 No debería convertirse en una plataforma generalista.
 
@@ -93,7 +95,7 @@ Prefiere capacidades operativas concretas frente a intenciones abstractas.
 
 Enumera las responsabilidades excluidas intencionalmente.
 
-Todo lo que no se incluya explícitamente debería quedar fuera del alcance por defecto.
+Enumera exclusiones cuando reduzcan ambigüedad; no hace falta listar todas las capacidades que la skill no ofrece.
 
 ---
 
@@ -101,7 +103,7 @@ Todo lo que no se incluya explícitamente debería quedar fuera del alcance por 
 
 ## Flujo de la skill
 
-Describe las etapas y el orden que requiere la capacidad concreta de la skill. Incluye solo los pasos necesarios y explica las condiciones para continuar, detenerse o solicitar aclaración.
+Describe las etapas y el orden que requiere la capacidad concreta de la skill. Incluye solo los pasos necesarios y explica las condiciones para continuar, detenerse o solicitar aclaración. Deja el flujo accionable en `SKILL.md`; coloca detalle adicional en referencias solo si hace falta cargarlo por separado.
 
 El orden Preguntar → Eliminar → Simplificar → Acelerar → Automatizar orienta las decisiones de gobernanza de GovMan; no es un flujo obligatorio para todas las skills.
 
@@ -151,11 +153,11 @@ Evita:
 
 ---
 
-# Límites de runtime
+# Límites de runtime (solo si aplica)
 
 ## Modelo de ejecución
 
-Define si la skill es:
+Describe el comportamiento relevante solo si la skill ejecuta acciones, usa herramientas o cambia estado. No es necesario clasificar cada skill en todas estas dimensiones:
 
 - asistencial;
 - consultiva;
@@ -170,7 +172,7 @@ El comportamiento de ejecución debe ser explícito.
 
 ---
 
-## Restricciones de escritura
+## Restricciones de escritura (si la skill modifica estado)
 
 Si existen operaciones de escritura:
 
@@ -183,7 +185,7 @@ La skill no debe mutar estado oculto en silencio.
 
 ---
 
-## Restricciones de memoria
+## Restricciones de memoria (si la skill usa memoria persistente)
 
 La memoria debería ser:
 
@@ -215,7 +217,7 @@ Si las personas no pueden entender qué hace la skill y por qué, la gobernanza 
 
 ---
 
-# Política de herramientas
+# Política de herramientas (si la skill usa herramientas)
 
 ## Principios de uso de herramientas
 
@@ -248,7 +250,7 @@ Antes de introducir una capacidad nueva, pregunta:
 
 ---
 
-# Filosofía ante fallos
+# Filosofía ante fallos (si hay ejecución o efectos externos)
 
 La skill debería fallar de forma:
 
@@ -268,7 +270,7 @@ La claridad operativa importa más que una fluidez artificial.
 
 ---
 
-# Principios de observabilidad
+# Principios de observabilidad (si hay ejecución o efectos externos)
 
 La skill debería preservar:
 
@@ -297,4 +299,4 @@ La sofisticación sin valor operativo es deuda arquitectónica.
 
 # Principio final
 
-> Una skill debe reducir la complejidad operativa más rápido de lo que crea complejidad arquitectónica.
+> El valor de una skill está en hacer más consistente o accesible una tarea mediante conocimiento e instrucciones reutilizables; ese valor debe justificar su costo de contexto y mantenimiento.

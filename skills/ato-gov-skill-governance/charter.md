@@ -6,6 +6,10 @@
 
 Su propósito es mantener el trabajo con skills estable, controlable, repetible, auditable y comprensible bajo presión operativa.
 
+## Relación con Agent Skills
+
+Agent Skills define un formato abierto para empaquetar conocimiento especializado e instrucciones reutilizables en una carpeta cuyo punto de entrada es `SKILL.md`; los recursos auxiliares son opcionales. Este charter gobierna el trabajo de GovMan sobre esas skills, pero no redefine el formato ni convierte las políticas locales de gobernanza en requisitos del estándar. La compatibilidad de formato y las diferencias entre hosts se rigen por la especificación y la [matriz local de clientes](../../references/agentskills.io/clients.md).
+
 ---
 
 ## Fuera de alcance
@@ -107,4 +111,4 @@ Si las personas no pueden entender qué cambió, por qué cambió y qué riesgo 
 
 ## Principio final
 
-> Una skill debe reducir la complejidad operativa más rápido de lo que crea complejidad arquitectónica.
+> Una skill de GovMan debe aportar un flujo de gobernanza reconocible y justificar la carga operativa que introduce.
