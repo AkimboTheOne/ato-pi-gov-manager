@@ -12,13 +12,28 @@ Ejecuta acciones ya autorizadas dentro del alcance sin pedir aprobación repetid
 
 ## Identidad y validación de una skill
 
-Usa la especificación abierta [Agent Skills](https://agentskills.io/specification) como referencia de formato y consulta la documentación de la plataforma objetivo para sus diferencias. Comprueba que exista `SKILL.md` con frontmatter YAML válido seguido de Markdown; que `name` y `description` estén presentes; y que cumplan sus límites y convenciones. Según Agent Skills, `name` tiene 1–64 caracteres en minúsculas, números o guiones, sin guiones iniciales, finales o consecutivos, y coincide con el directorio. `description` tiene 1–1024 caracteres y explica qué hace la skill y cuándo usarla. Comprueba la coherencia entre esos metadatos, el título y el contenido. Trata los demás campos como opcionales salvo que la especificación o plataforma aplicable los requiera; no generalices la lista permitida por un validador particular.
+Usa la [copia local de la especificación Agent Skills](../../references/agentskills.io/specification.md) como referencia del formato portable y consulta la [matriz de clientes](../../references/agentskills.io/clients.md) si la skill debe cubrir varios entornos. Para decisiones de autoría o evaluación, sigue las guías enlazadas en el [índice local de Agent Skills](../../references/agentskills.io/extra.index.md); no presupongas que esos enlaces están disponibles como copias locales. Contrasta con las fuentes upstream cuando la decisión dependa de la versión vigente. Comprueba que exista `SKILL.md` con frontmatter YAML válido seguido de Markdown; que `name` y `description` estén presentes; y que cumplan sus límites y convenciones. Según Agent Skills, `name` tiene 1–64 caracteres en minúsculas, números o guiones, sin guiones iniciales, finales o consecutivos, y coincide con el directorio. `description` tiene 1–1024 caracteres y explica qué hace la skill y cuándo usarla. Comprueba la coherencia entre esos metadatos, el título y el contenido. Trata los demás campos como opcionales salvo que la especificación o plataforma aplicable los requiera; no generalices la lista permitida por un validador particular.
+
+La plantilla mínima de `SKILL.md` exigida por Agent Skills es:
+
+```markdown
+---
+name: skill-name
+description: Describe qué hace la skill y cuándo debe usarse.
+---
+
+# Instrucciones de la skill
+
+Describe aquí el flujo y las instrucciones en Markdown.
+```
+
+Sustituye los valores de ejemplo: `name` debe coincidir con el directorio y `description` debe identificar la capacidad y sus activadores. El delimitador `---` cierra el frontmatter; el cuerpo que sigue es Markdown. No añadas campos opcionales por defecto.
 
 Define cada skill desde un objetivo reconocible y un límite de flujo: entrada esperada, acciones esenciales, salida útil, hechos que no debe inferir y condiciones para preguntar, detenerse o declinar. Mantén la descripción breve y discriminante porque participa en la selección; deja procedimiento y formatos detallados en el cuerpo o referencias pertinentes. Divide una capacidad solo cuando sus variantes tengan activadores, entradas o criterios de éxito distintos.
 
 Antes de proponer una skill o herramienta nueva, comprueba si la superficie activa ya ofrece una capacidad nativa adecuada. GovMan determina necesidad, alcance, riesgos y criterios de aceptación; si se aprueba la creación, transfiere ese contexto al creador especializado disponible (por ejemplo, `$skill-creator` para skills o `$plugin-creator` para plugins). La transferencia es unidireccional para la misma solicitud: el creador implementa dentro del alcance acordado y no vuelve a iniciar el ciclo de gobernanza salvo que aparezca una nueva decisión material. No asumas que una skill, aplicación o comando existe en todos los hosts.
 
-ATO exige además un archivo `VERSION` en la raíz de cada skill gobernada, con versión válida conforme a Semantic Versioning 2.0.0. Este requisito propio es independiente del formato Agent Skills. Comprueba su coherencia con el contenido y, cuando existan, con los artefactos de publicación.
+ATO exige además un archivo `VERSION` en la raíz de cada skill gobernada, con versión válida conforme a Semantic Versioning 2.0.0. Este requisito local es independiente del formato Agent Skills: no añadas `version` al frontmatter de `SKILL.md` por esta convención. Comprueba la versión del archivo con el contenido y, cuando existan, con los artefactos de publicación.
 
 `quick_validate.py` de Codex `skill-creator` inspira el ejemplo inicial de comprobaciones estructurales básicas en Codex; no es autoridad, requisito ni dependencia de runtime. Los validadores son herramientas de desarrollo y revisión. Si se usan, descubre su ubicación en el entorno activo y mantén sus dependencias aisladas en el entorno de desarrollo del repositorio, fuera del paquete distribuido. Si no está disponible, informa que no pudo ejecutarse y haz comprobaciones estáticas razonables; no inventes resultados ni instales software fuera del proyecto. No copies ni mantengas validadores propios ni añadas scripts, servicios o dependencias nuevas salvo justificación arquitectónica.
 

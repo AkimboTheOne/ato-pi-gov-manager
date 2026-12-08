@@ -2,7 +2,7 @@
 
 Resumen aplicable a las skills del dominio inicial. `FOUNDATION.md` conserva los fundamentos generales de ingeniería del plugin.
 
-Aplica el orden **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar**. No optimices antes de simplificar ni automatices antes de que el proceso sea estable.
+Aplica el orden **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar** cuando una tarea requiera varias de estas decisiones. Es un orden de prioridades y dependencias, no una secuencia obligatoria de invocación: enruta solo a la fase pertinente y resuelve dentro de ella los requisitos previos necesarios. No optimices antes de simplificar ni automatices antes de que el proceso sea estable.
 
 El agente ejerce control delegado dentro del objetivo, alcance y permisos recibidos. Puede recomendar y ejecutar acciones ya autorizadas, pero no ampliar permisos ni presentar una recomendación como aprobación. La persona conserva la decisión final, la aprobación exigible y la capacidad de anulación.
 

@@ -14,6 +14,6 @@ Este aprendizaje surgió al revisar `ato-skill-governance`. Tratar `SKILL.md` y 
 
 ## Notas de gobernanza
 
-- Compatible con el orden requerido: Preguntar (Question), Eliminar (Eliminate), Simplificar (Simplify), Acelerar (Accelerate) y Automatizar (Automate).
+- Compatible con el orden de prioridades y dependencias: Preguntar (Question), Eliminar (Eliminate), Simplificar (Simplify), Acelerar (Accelerate) y Automatizar (Automate). No exige invocar todas las fases para cada solicitud.
 - Reduce la ambigüedad sin añadir comportamiento en runtime, estado oculto, automatización ni orquestación.
 - Mantiene la memoria doctrinal legible por personas y versionada junto con la skill canónica.
