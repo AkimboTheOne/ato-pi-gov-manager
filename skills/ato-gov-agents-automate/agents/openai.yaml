@@ -1,0 +1,5 @@
+interface:
+  display_name: "GovMan: evaluar automatización AGENTS.md"
+  short_description: "Evalúa automatización con límites humanos."
+policy:
+  allow_implicit_invocation: true

@@ -1,14 +1,14 @@
 {
   "name": "ato-gov-man",
-  "version": "0.6.0",
-  "description": "Gobierno humano y práctico de artefactos de inteligencia artificial.",
+  "version": "0.7.2",
+  "description": "Gobierno humano de skills, AGENTS.md y versiones SemVer de artefactos IA.",
   "author": {
     "name": "ATO"
   },
   "interface": {
     "displayName": "GovMan AI",
     "shortDescription": "Gobierno de artefactos IA",
-    "longDescription": "GovMan AI gobierna artefactos de inteligencia artificial con procesos explícitos y control humano. Su primer dominio es el diseño, revisión y evolución de skills; el catálogo crecerá conforme se definan capacidades concretas.",
+    "longDescription": "GovMan AI gobierna skills, archivos AGENTS.md y sus versiones SemVer con procesos explícitos y control humano.",
     "developerName": "ATO",
     "category": "Developer Tools",
     "capabilities": [],

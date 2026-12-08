@@ -1,0 +1,5 @@
+interface:
+  display_name: "GovMan: simplificar AGENTS.md"
+  short_description: "Aclara reglas raíz y anidadas."
+policy:
+  allow_implicit_invocation: true

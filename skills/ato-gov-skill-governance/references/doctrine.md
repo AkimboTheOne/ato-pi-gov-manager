@@ -2,7 +2,7 @@
 
 Resumen aplicable a las skills del dominio inicial. `FOUNDATION.md` conserva los fundamentos generales de ingeniería del plugin.
 
-Aplica el orden **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar** cuando una tarea requiera varias de estas decisiones. Es un orden de prioridades y dependencias, no una secuencia obligatoria de invocación: enruta solo a la fase pertinente y resuelve dentro de ella los requisitos previos necesarios. No optimices antes de simplificar ni automatices antes de que el proceso sea estable.
+`FOUNDATION.md` define la doctrina transversal. En este dominio, úsala para seleccionar la decisión pertinente y enrutar una sola vez. Pregunta si la necesidad, responsabilidad, alcance o riesgo no pueden aclararse con el contexto disponible; evalúa eliminación al cambiar estructura o capacidad; simplifica cuando haga falta antes de acelerar o automatizar. No exijas invocar las cinco fases ni uses el orden para bloquear tareas acotadas. Acelerar requiere un proceso estable y fricción medible; automatizar requiere estabilidad, límites y supervisión claros.
 
 El agente ejerce control delegado dentro del objetivo, alcance y permisos recibidos. Puede recomendar y ejecutar acciones ya autorizadas, pero no ampliar permisos ni presentar una recomendación como aprobación. La persona conserva la decisión final, la aprobación exigible y la capacidad de anulación.
 

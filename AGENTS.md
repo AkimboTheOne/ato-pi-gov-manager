@@ -24,17 +24,17 @@ por encima de la sofisticación arquitectónica.
 
 ---
 
-## Orden obligatorio de decisión
+## Orden de decisión
 
-Antes de implementar, optimizar o automatizar cualquier cosa:
+**Preguntar → Eliminar → Simplificar → Acelerar → Automatizar** establece la prioridad entre decisiones que sean pertinentes. Es una doctrina transversal, no una secuencia de fases que toda tarea deba completar.
 
-1. Preguntar (Question)
-2. Eliminar (Eliminate)
-3. Simplificar (Simplify)
-4. Acelerar (Accelerate)
-5. Automatizar (Automate)
+- Comprueba necesidad, responsable, alcance y riesgos con el contexto disponible. Pregunta solo si una incertidumbre material no puede resolverse razonablemente con ese contexto.
+- Considera eliminar duplicación o pasos innecesarios cuando la tarea añada, mueva o reorganice reglas o capacidades; no conviertas esa consideración en una fase aparte si no cambia la decisión.
+- Simplifica antes de optimizar o automatizar cuando el diseño o proceso lo necesite.
+- Acelera únicamente un proceso estable con fricción medible.
+- Considera automatizar al final, con entradas, salidas, límites, supervisión y anulación claros.
 
-No cambies este orden.
+Selecciona la fase pertinente y enruta una sola vez. Resuelve dentro de ella los requisitos previos relevantes; omite fases que no aporten a la tarea y no bloquees trabajo acotado para cumplir una secuencia ceremonial. Si varias alternativas siguen siendo pertinentes, conserva el orden de prioridad. La solicitud de una fase directa conserva este mismo criterio.
 
 ---
 

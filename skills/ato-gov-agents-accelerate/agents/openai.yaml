@@ -1,0 +1,5 @@
+interface:
+  display_name: "GovMan: acelerar mantenimiento AGENTS.md"
+  short_description: "Reduce fricción medible en procesos estables."
+policy:
+  allow_implicit_invocation: true

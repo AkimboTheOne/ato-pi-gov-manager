@@ -1,0 +1,5 @@
+interface:
+  display_name: "GovMan: eliminar duplicación AGENTS.md"
+  short_description: "Retira reglas repetidas o innecesarias."
+policy:
+  allow_implicit_invocation: true

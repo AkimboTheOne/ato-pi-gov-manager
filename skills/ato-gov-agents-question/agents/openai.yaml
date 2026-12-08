@@ -1,0 +1,5 @@
+interface:
+  display_name: "GovMan: validar gobierno de AGENTS.md"
+  short_description: "Cuestiona necesidad, alcance y riesgo."
+policy:
+  allow_implicit_invocation: true

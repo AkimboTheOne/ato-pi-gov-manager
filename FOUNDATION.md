@@ -8,7 +8,7 @@ Estos principios guían el diseño y mantenimiento de skills, agentes, copilotos
 
 > Cuestiona, elimina y simplifica antes de acelerar o automatizar.
 
-Aplica el orden **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar** como secuencia obligatoria de decisión definida por `AGENTS.md`: considera las fases en ese orden, pero ejecuta o invoca solo las que correspondan al objetivo; no es obligatorio recorrer todas las skills en cada tarea. Para gobernanza de skills, consulta la [doctrina operativa de GovMan](skills/ato-gov-skill-governance/references/doctrine.md), que precisa cómo enrutar y resolver los requisitos previos dentro de la fase elegida.
+Aplica **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar** como prioridad entre decisiones pertinentes, no como flujo obligatorio ni contrato de enrutamiento. Comprueba necesidad y límites con el contexto disponible; pregunta solo ante incertidumbre material. Considera eliminar redundancias al cambiar reglas o capacidades; simplifica antes de optimizar cuando haga falta; acelera únicamente procesos estables con fricción medible; y automatiza al final, con límites y supervisión claros. Selecciona la fase pertinente, resuelve dentro de ella los requisitos previos relevantes y omite fases que no cambien el resultado. Esta doctrina no debe bloquear tareas acotadas ni exigir invocar todas las skills. Las doctrinas de dominio precisan su aplicación sin alterar esta prioridad.
 
 ## Valores predeterminados
 
