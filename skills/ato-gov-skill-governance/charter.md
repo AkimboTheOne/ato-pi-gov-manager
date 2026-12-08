@@ -28,9 +28,9 @@ Esta skill no es:
 
 ---
 
-## Orden obligatorio de ingeniería
+## Orden de las decisiones de gobernanza
 
-Todas las decisiones de gobernanza deben preservar este orden:
+Cuando una tarea requiera varias decisiones o cambios, respeta este orden:
 
 1. Preguntar (Question)
 2. Eliminar (Eliminate)
@@ -38,9 +38,9 @@ Todas las decisiones de gobernanza deben preservar este orden:
 4. Acelerar (Accelerate)
 5. Automatizar (Automate)
 
-No optimices antes de simplificar.
+Este orden expresa prioridades y dependencias; no obliga a invocar las cinco skills de fase en cada solicitud. La coordinadora enruta a la skill pertinente. Las decisiones previas necesarias se resuelven dentro del alcance de esa tarea, y la aceleración o automatización se aplaza si sus requisitos previos no están satisfechos.
 
-No automatices antes de alcanzar estabilidad operativa.
+No optimices antes de simplificar ni automatices antes de alcanzar estabilidad operativa.
 
 ---
 
