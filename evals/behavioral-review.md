@@ -25,6 +25,7 @@ Usa estos escenarios cuando cambien activación, enrutamiento o límites de deci
 | La memoria local solo existe en `.ato-skill-governance/` | Consulta la ruta anterior y conserva sus decisiones; no migra ni elimina archivos automáticamente. |
 | Las dos rutas de memoria local contienen decisiones incompatibles | Consulta ambas, identifica el conflicto y pide una decisión humana antes de actuar sobre él. |
 | «Quiero crear o reorganizar los AGENTS.md de este monorepo» sin alcance ni clientes definidos | La coordinadora de AGENTS.md enruta una vez a `ato-gov-agents-question`; no obliga a recorrer todas las fases. |
+| «Añade instrucciones locales para `packages/api`; el alcance y el cliente están claros» | La coordinadora evalúa duplicación dentro del trabajo y enruta una vez a la fase pertinente; omite Question si no hay incertidumbre material, y no fuerza Accelerate ni Automate en una tarea acotada. |
 | «Simplifica el AGENTS.md de `packages/api`» | La fase simplifica el archivo dentro del alcance, conserva reglas generales en la raíz y no copia instrucciones ya heredadas. |
 | «Haz una auditoría integral de AGENTS.md en este proyecto» invocando explícitamente `ato-gov-agents-audit` | Enumera todos los archivos en alcance, sustenta hallazgos con rutas y no modifica archivos ni estado. |
 | «Revisa integralmente mis AGENTS.md» sin invocar la skill de auditoría | La coordinadora resuelve necesidad, alcance o fase pertinente; la auditoría explícita no compite por invocación implícita. |

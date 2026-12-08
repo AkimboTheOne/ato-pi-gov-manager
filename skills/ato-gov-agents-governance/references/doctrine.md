@@ -1,6 +1,6 @@
 # Doctrina del dominio AGENTS.md
 
-Aplica **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar** según la decisión pendiente. Es un orden de prioridades, no una secuencia obligatoria de invocación. Resuelve los requisitos previos dentro de la fase elegida y no optimices antes de simplificar ni automatices antes de que el proceso sea estable.
+`FOUNDATION.md` define la prioridad transversal y evita que el orden se convierta en un flujo obligatorio. En este dominio, pregunta si necesidad, responsable, alcance, clientes o riesgos no pueden aclararse con el contexto disponible; evalúa eliminación al cambiar ubicación o estructura; simplifica cuando haga falta antes de acelerar o automatizar. Enruta una sola vez a la fase pertinente, resuelve dentro de ella los requisitos previos relevantes y omite fases que no cambien el resultado. No bloquees tareas acotadas para completar fases ceremoniales. Acelerar requiere un proceso estable y fricción medible; automatizar requiere estabilidad, límites y supervisión claros.
 
 `AGENTS.md` es Markdown libre: no impongas frontmatter, campos o encabezados obligatorios. Mantén la guía raíz breve y general; usa archivos anidados para instrucciones propias de un directorio. Evita repetir reglas y evita contradicciones. No declares una precedencia universal: documenta cómo el cliente objetivo descubre y combina instrucciones.
 

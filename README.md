@@ -23,7 +23,7 @@
 | `ato-gov-agents-automate` | Evalúa automatización con límites y supervisión humana. |
 | `ato-gov-semver` | Infiere y valida versiones SemVer del plugin y sus artefactos de gobierno. |
 
-Las skills pueden invocarse directamente; cada coordinadora enruta según el dominio y la etapa pertinente. El proceso aplica **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar** sin forzar las cinco fases en cambios menores. La auditoría integral es explícita y de solo lectura.
+Las skills pueden invocarse directamente; cada coordinadora enruta una vez según el dominio y la fase pertinente. **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar** expresa prioridad entre decisiones, no un flujo obligatorio: se omiten fases que no cambien el resultado y no se bloquean tareas acotadas para recorrerlas todas. La auditoría integral es explícita y de solo lectura.
 
 ### Convención de skills
 
