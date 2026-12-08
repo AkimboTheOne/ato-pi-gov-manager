@@ -2,6 +2,8 @@
 
 Guía de adaptación para skills portables entre ChatGPT/Codex, GitHub Copilot, VS Code y Kiro. Resume documentación oficial consultada el 8 de diciembre de 2026. Las rutas, opciones y disponibilidad cambian por producto, harness, versión y política de workspace; confirma la documentación enlazada antes de distribuir o diagnosticar una skill.
 
+Para gobernar un cliente concreto, usa primero su [referencia local resumida](../clients/README.md). Las fuentes web que figuran allí se reservan para comprobar cambios recientes o excepciones de versión.
+
 ## Mínimo común denominador
 
 Para una skill fuente que deba poder adaptarse a los cuatro entornos, conserva solo el contrato portable de Agent Skills:
