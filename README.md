@@ -8,6 +8,7 @@
 |---|---|
 | `ato-gov-skill-info` | Informa capacidades y límites actuales del plugin. |
 | `ato-gov-skill-governance` | Entrada automática; coordina y enruta solicitudes sobre skills. |
+| `ato-gov-skill-audit` | Auditoría explícita y de solo lectura del conjunto de skills; entrega un informe listo para convertir en plan. |
 | `ato-gov-skill-question` | Valida necesidad, alcance, alternativas y riesgo. |
 | `ato-gov-skill-eliminate` | Identifica duplicación y complejidad que puede retirarse. |
 | `ato-gov-skill-simplify` | Simplifica estructura e instrucciones de skills. |
@@ -18,7 +19,7 @@ Las skills pueden invocarse directamente; la coordinadora enruta según la etapa
 
 ### Convención de skills
 
-Los nombres usan `ato-gov-skill-<capacidad>` y coinciden exactamente con el directorio. La descripción de cada `SKILL.md` indica el objetivo y cuándo aplica. Todas las skills permiten selección implícita y también invocación directa; la coordinadora es la entrada general para tareas y enruta a una sola fase. `info` informa el catálogo y es terminal para consultas solo informativas.
+Los nombres usan `ato-gov-skill-<capacidad>` y coinciden exactamente con el directorio. La descripción de cada `SKILL.md` indica el objetivo y cuándo aplica. Las skills pueden invocarse directamente; su selección implícita se rige por `agents/openai.yaml`. La coordinadora es la entrada general para tareas y enruta a una sola fase. `info` es terminal para consultas de inventario; `audit` requiere invocación explícita para no competir con la coordinadora ni las fases.
 
 ## Estructura
 
@@ -28,6 +29,7 @@ skills/ato-gov-skill-governance/references/doctrine.md
 skills/
 ├── ato-gov-skill-info/SKILL.md
 ├── ato-gov-skill-governance/{SKILL.md, charter.md, memory/, references/doctrine.md}
+├── ato-gov-skill-audit/{SKILL.md, VERSION, agents/openai.yaml}
 ├── ato-gov-skill-question/SKILL.md + reference.md
 ├── ato-gov-skill-eliminate/SKILL.md + reference.md
 ├── ato-gov-skill-simplify/SKILL.md + reference.md

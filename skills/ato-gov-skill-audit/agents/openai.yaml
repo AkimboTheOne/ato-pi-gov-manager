@@ -1,0 +1,5 @@
+interface:
+  display_name: "GovMan: auditar gobernanza de skills"
+  short_description: "Audita skills y prepara un informe para plan."
+policy:
+  allow_implicit_invocation: false
