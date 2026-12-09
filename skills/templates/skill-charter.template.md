@@ -34,9 +34,11 @@ Debe reflejar el propósito de la skill y ser coherente con su nombre técnico y
 
 ## Idioma y convenciones técnicas
 
-Redacta el contenido en el idioma más adecuado para la audiencia de esta skill. El repositorio puede contener skills en distintos idiomas.
+Para este proyecto, usa español como idioma predeterminado para la prosa dirigida a operadores y mantenedores. El repositorio puede contener skills en otros idiomas si su audiencia concreta lo requiere; registra esa decisión en el charter. No elijas inglés solo porque el tema sea técnico.
 
-Mantén en inglés los nombres de archivos y directorios, los campos e identificadores de metadata, los valores de contrato consumidos por herramientas y las keywords de industria establecidas. La prosa y los textos descriptivos de metadata pueden usar el idioma elegido. Conserva en inglés los términos técnicos establecidos cuando su traducción reduzca la precisión o dificulte su reconocimiento.
+Mantén en inglés los nombres de archivos y directorios, los campos de frontmatter, las claves de metadata, los comandos, las APIs y los valores de contrato consumidos por herramientas. La prosa y los textos descriptivos de metadata pueden usar el idioma elegido. Conserva en inglés los términos técnicos establecidos cuando su traducción reduzca la precisión o dificulte su reconocimiento.
+
+Mantén una fuente canónica para cada guía operativa. Crea una traducción solo si hay una audiencia que la necesite y evita duplicar documentos completos en varios idiomas si pueden divergir.
 
 ---
 
