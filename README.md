@@ -29,6 +29,10 @@ Las skills pueden invocarse directamente; cada coordinadora enruta una vez segú
 
 Las skills de dominio usan los prefijos `ato-gov-skill-<capacidad>` y `ato-gov-agents-<capacidad>`; `ato-gov-semver` es transversal a ambos. Los nombres coinciden exactamente con el directorio. La descripción de cada `SKILL.md` indica el objetivo y cuándo aplica. Las skills pueden invocarse directamente; su selección implícita se rige por `agents/openai.yaml`. Cada coordinadora atiende un dominio y enruta a una sola fase. `info` es terminal para consultas de inventario; ambas skills `audit` requieren invocación explícita para no competir con la coordinación ni las fases.
 
+## Idioma y criterio editorial
+
+El español es el idioma predeterminado para la prosa operativa dirigida a quienes mantienen este proyecto. Se puede elegir otro idioma para una audiencia concreta; los nombres de archivos, campos de frontmatter, claves de metadata, comandos, APIs y valores consumidos por herramientas conservan su forma estable, normalmente en inglés. Mantenemos una fuente canónica para cada guía operativa y traducimos solo cuando haya una audiencia que lo necesite.
+
 ## Estructura
 
 ```text

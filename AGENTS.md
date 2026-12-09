@@ -24,6 +24,16 @@ por encima de la sofisticación arquitectónica.
 
 ---
 
+## Idioma y criterio editorial
+
+Usa español como idioma predeterminado para la prosa operativa de este proyecto, porque sus operadores y mantenedores trabajan principalmente en español. Elige otro idioma cuando el artefacto tenga una audiencia concreta que lo requiera y deja clara esa decisión; no uses inglés solo porque el tema sea técnico.
+
+Conserva en inglés los identificadores que deban coincidir con el ecosistema: nombres de archivos y directorios, campos de frontmatter, claves de metadata, comandos, APIs y valores literales consumidos por herramientas. Mantén en inglés los términos técnicos establecidos cuando traducirlos reduzca precisión o reconocimiento.
+
+Mantén una única fuente canónica para las instrucciones operativas. Añade traducciones cuando exista una audiencia que las necesite y evita duplicar guías completas en varios idiomas si pueden divergir.
+
+---
+
 ## Orden de decisión
 
 **Preguntar → Eliminar → Simplificar → Acelerar → Automatizar** establece la prioridad entre decisiones que sean pertinentes. Es una doctrina transversal, no una secuencia de fases que toda tarea deba completar.
